@@ -1,7 +1,6 @@
+# E-Commerce Funnel & Bot Auditor
 
-# E-Commerce Log & Session Analyzer
-
-A Python project that reads website logs and finds useful patterns using basic DSA.
+A Python project that reads website logs and finds useful patterns using DSA.
 
 ## Features
 - Flags bot IPs (more than 10 requests in 60 seconds)
